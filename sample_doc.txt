@@ -1,0 +1,3 @@
+Este é um documento de exemplo com políticas da empresa.
+Os funcionários podem solicitar reembolso de internet para trabalho remoto.
+Cursos da Alura podem ser reembolsados com aprovação prévia do gestor.
